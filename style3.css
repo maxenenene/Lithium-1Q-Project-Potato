@@ -1,0 +1,8 @@
+.navigation{
+    font-family: cursive;
+    display: flex;
+    gap: 300px;
+    margin-left: 25%;
+    font-size: larger;
+    margin-top: 20px;
+}
